@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router'
 import { store } from './store.js'
 import AppLogo from './components/AppLogo.vue'
 import SearchModal from './components/SearchModal.vue'
+import IntroSplash from './components/IntroSplash.vue'
 
 const route = useRoute()
 const progress = ref(0)
@@ -65,4 +66,5 @@ const font = (d) => (store.fontSize = Math.min(1.4, Math.max(0.9, store.fontSize
   </button>
 
   <SearchModal />
+  <IntroSplash />
 </template>
